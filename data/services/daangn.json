@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-11-28T01:03:35.074Z",
+      "measured_at": "2026-11-28T23:20:37.108Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.daangn.com/kr/",
             "redirected": true,
-            "elapsed_ms": 3772,
-            "body_sha256": "b8a8593782143c86c89bcad07d9a6224e1597e447a64ce2dce7349b2ac657597",
+            "elapsed_ms": 3180,
+            "body_sha256": "c190f70a5108af7a733166ab7278e6323d1a181196c106df48d711ac038f9f9d",
             "content_type": "text/html",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-11-20T23:39:56.758Z",
+            "at": "2026-11-28T23:20:37.108Z",
             "note": null
           }
         }
@@ -101,7 +101,7 @@
         "ja",
         "ko"
       ],
-      "measured_at": "2026-11-28T01:03:35.074Z",
+      "measured_at": "2026-11-28T23:20:37.108Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -153,7 +153,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-11-28T01:03:35.074Z",
+      "measured_at": "2026-11-28T23:20:37.108Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -182,7 +182,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-11-28T01:03:35.074Z",
+      "measured_at": "2026-11-28T23:20:37.108Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
