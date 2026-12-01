@@ -19,10 +19,10 @@
   },
   "signals": {
     "overseas_access": {
-      "value": "ok",
-      "measured_at": "2026-11-29T23:40:42.055Z",
-      "first_seen_at": "2026-08-15T02:48:11.388Z",
-      "last_changed_at": null,
+      "value": "degraded",
+      "measured_at": "2026-12-01T08:19:01.000Z",
+      "first_seen_at": "2026-12-01T08:19:01.000Z",
+      "last_changed_at": "2026-12-01T08:19:01.000Z",
       "method": "auto:overseas_access",
       "confidence": "auto",
       "evidence": {
@@ -30,17 +30,17 @@
           {
             "id": "github-actions",
             "country": "us",
-            "http_status": 200,
+            "http_status": 500,
             "final_url": "https://www.kyobobook.co.kr/",
             "redirected": false,
-            "elapsed_ms": 2927,
-            "body_sha256": "91e1f9b15c4c465aff76e20a710da3d6649fa813edbaccc4449f963e1fba7469",
+            "elapsed_ms": 5602,
+            "body_sha256": "847aeac59ad20e86cd1452703fefd13b0cffb14c56a5836862d82c5353e7c8b7",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
           }
         ],
-        "note": null,
+        "note": "서버 오류 응답 — 일시적 장애일 수 있다",
         "by_vantage": {
           "us·Arizona": {
             "value": "ok",
@@ -48,9 +48,9 @@
             "note": null
           },
           "us·Virginia": {
-            "value": "ok",
-            "at": "2026-11-26T01:31:34.536Z",
-            "note": null
+            "value": "degraded",
+            "at": "2026-12-01T08:19:01.000Z",
+            "note": "서버 오류 응답 — 일시적 장애일 수 있다"
           },
           "us·California": {
             "value": "ok",
@@ -124,7 +124,9 @@
         "accept_language_responsive": true,
         "latin_char_ratio": 0.111,
         "hangul_char_ratio": 0.58,
-        "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
+        "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다.",
+        "last_attempt_at": "2026-12-01T08:19:01.000Z",
+        "last_attempt_failed": "http_status=500"
       }
     },
     "signup_phone_auth": {
@@ -147,7 +149,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-11-29T23:40:42.055Z",
+      "measured_at": "2026-12-01T08:19:01.000Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -197,7 +199,9 @@
           "text": []
         },
         "scope_note": "공개 페이지만 스캔한다. 결제 페이지가 로그인 뒤에 있으면 gateways가 비는 것이 정상이며, 이는 \"PG가 없다\"는 뜻이 아니라 \"공개 범위에서 탐지되지 않았다\"는 뜻이다.",
-        "payment_attempt": "never"
+        "payment_attempt": "never",
+        "last_attempt_at": "2026-12-01T08:19:01.000Z",
+        "last_attempt_failed": "정상 응답을 받은 페이지가 없어 스캔하지 못함"
       }
     },
     "support_en": {

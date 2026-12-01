@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:19:01.000Z",
+  "changes": [
+    {
+      "service_id": "chingu-mobile",
+      "signal": "overseas_access",
+      "from": "blocked",
+      "to": "ok",
+      "changed_at": "2026-12-01T08:19:01.000Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Virginia",
+        "ip_asn": "AS8075"
+      }
+    },
+    {
+      "service_id": "kyobo",
+      "signal": "overseas_access",
+      "from": "ok",
+      "to": "degraded",
+      "changed_at": "2026-12-01T08:19:01.000Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Virginia",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
+}

@@ -19,10 +19,10 @@
   },
   "signals": {
     "overseas_access": {
-      "value": "blocked",
-      "measured_at": "2026-11-29T23:40:42.055Z",
-      "first_seen_at": "2026-10-06T22:18:22.468Z",
-      "last_changed_at": "2026-10-06T22:18:22.468Z",
+      "value": "ok",
+      "measured_at": "2026-12-01T08:19:01.000Z",
+      "first_seen_at": "2026-12-01T08:19:01.000Z",
+      "last_changed_at": "2026-12-01T08:19:01.000Z",
       "method": "auto:overseas_access",
       "confidence": "auto",
       "evidence": {
@@ -31,18 +31,16 @@
             "id": "github-actions",
             "country": "us",
             "http_status": 200,
-            "final_url": "https://chingumobile.com/ko",
+            "final_url": "https://chingumobile.com/en",
             "redirected": true,
-            "elapsed_ms": 5873,
-            "body_sha256": "28b8c63de88d197f65320159d7ed446149156151e74db675e1025f43ddb6097b",
+            "elapsed_ms": 6274,
+            "body_sha256": "f7cbbaa1ce9efad0efc262701eef59a778ad0a2a4e7e4e01a67c717b77ae4c1f",
             "content_type": "text/html; charset=utf-8",
-            "geo_block_markers": [
-              "국내에서만 이용"
-            ],
+            "geo_block_markers": [],
             "ambiguous_deny_markers": []
           }
         ],
-        "note": "본문이 지역(국가) 제한을 명시함",
+        "note": null,
         "by_vantage": {
           "us·Arizona": {
             "value": "blocked",
@@ -50,9 +48,9 @@
             "note": "본문이 지역(국가) 제한을 명시함"
           },
           "us·Virginia": {
-            "value": "blocked",
-            "at": "2026-11-26T01:31:34.536Z",
-            "note": "본문이 지역(국가) 제한을 명시함"
+            "value": "ok",
+            "at": "2026-12-01T08:19:01.000Z",
+            "note": null
           },
           "us·California": {
             "value": "blocked",
@@ -102,25 +100,38 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-11-29T23:40:42.055Z",
+      "measured_at": "2026-12-01T08:19:01.000Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
       "confidence": "auto",
       "evidence": {
-        "declared_html_lang": "ko",
+        "declared_html_lang": "en",
         "hreflang": [],
-        "language_switcher_links": {},
+        "language_switcher_links": {
+          "en": [
+            "https://chingumobile.com/en/member/cart",
+            "https://chingumobile.com/en/plans/select/prepaid",
+            "https://chingumobile.com/en/plans/detail/1546",
+            "https://chingumobile.com/en/plans/detail/1552",
+            "https://chingumobile.com/en/plans/detail/1832"
+          ]
+        },
         "english_url_checks": [
           {
             "url": "https://www.chingumobile.com/en",
             "status": 200,
-            "ok": true
+            "ok": false
+          },
+          {
+            "url": "https://www.chingumobile.com/en/",
+            "status": 200,
+            "ok": false
           }
         ],
         "accept_language_responsive": false,
-        "latin_char_ratio": 0.226,
-        "hangul_char_ratio": 0.336,
+        "latin_char_ratio": 0.681,
+        "hangul_char_ratio": 0.003,
         "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
       }
     },
@@ -164,7 +175,7 @@
           }
         ],
         "detection_note": "DOM에서 본인인증 위젯 시그니처를 탐지한 결과다. 가입을 시도하지 않으므로 required/optional 구분은 \"대안 가입 경로가 함께 보이는가\"에 근거한 휴리스틱이며, 반증 제보로 정정 가능하다.",
-        "last_attempt_at": "2026-11-29T23:40:42.055Z",
+        "last_attempt_at": "2026-12-01T08:19:01.000Z",
         "last_attempt_failed": "가입 절차가 아니라 로그인 화면으로 보임 — 가입 단계의 본인인증 여부는 판정하지 않음"
       }
     },
@@ -179,7 +190,7 @@
         "not_measured": "앱 ID 미상",
         "hint": "data/seeds/services.seed.json 의 hints.ios_app_id / hints.android_package 를 채우면 측정된다",
         "method_limitation": "국가별 출시 여부는 측정하지 않는다. iTunes lookup(country=), apps.apple.com 스토어프론트 페이지, play.google.com(gl=) 세 경로 모두 앱의 존재 여부만 반영하고 배포 국가를 구분하지 않는 것을 2026-08-15에 확인했다 (한국 전용으로 보이는 앱도 모든 국가에서 동일 응답). 추측으로 채우지 않고 countries=null 로 남긴다.",
-        "last_attempt_at": "2026-11-29T23:40:42.055Z",
+        "last_attempt_at": "2026-12-01T08:19:01.000Z",
         "last_attempt_failed": "앱 ID 미상"
       }
     },
@@ -188,7 +199,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-11-29T23:40:42.055Z",
+      "measured_at": "2026-12-01T08:19:01.000Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -249,7 +260,7 @@
           "reason": "명시적 문구 없음 — 휴리스틱만으로는 판정하지 않는다"
         },
         "reused": "고객지원 페이지 내용이 지난 측정과 동일해 재분류하지 않음 (LLM 호출 생략)",
-        "last_attempt_at": "2026-11-29T23:40:42.055Z",
+        "last_attempt_at": "2026-12-01T08:19:01.000Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },
