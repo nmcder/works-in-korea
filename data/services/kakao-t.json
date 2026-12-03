@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.kakaomobility.com/",
             "redirected": false,
-            "elapsed_ms": 3645,
-            "body_sha256": "59c4a2f00df35467fdf95bc9f7fe0ae4ee39910c7665797b9ad6e1cc3aa882b2",
+            "elapsed_ms": 3244,
+            "body_sha256": "2d146cf80c35837115ccab73b02ff866b072f59dcac98efbb13da6b4a70bad51",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-11-28T23:20:37.108Z",
+            "at": "2026-12-03T19:19:26.354Z",
             "note": null
           }
         }
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -160,7 +160,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

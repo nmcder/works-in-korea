@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-17T18:34:29.140Z",
       "last_changed_at": "2026-08-17T18:34:29.140Z",
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.kebhana.com/",
             "redirected": false,
-            "elapsed_ms": 5681,
+            "elapsed_ms": 5378,
             "body_sha256": "4b30db03113e6ee2b67c450daddf7349a204fb84ac1887550558abf611d2174b",
             "content_type": "text/html",
             "geo_block_markers": [],
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-11-28T23:20:37.108Z",
+            "at": "2026-12-03T19:19:26.354Z",
             "note": null
           }
         }
@@ -132,7 +132,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -161,7 +161,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-17T18:34:29.140Z",
       "last_changed_at": "2026-08-17T18:34:29.140Z",
       "method": "auto:payment_gate",

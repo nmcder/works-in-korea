@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://nol.yanolja.com/",
             "redirected": true,
-            "elapsed_ms": 4068,
-            "body_sha256": "0a4d44b17f1e5ecf31c15c99ec85a921fb8f0450d5b930853c9af18a9219423d",
+            "elapsed_ms": 3558,
+            "body_sha256": "0070cee635de91d456f473b6e196ab6f99db1c58e115a780f0e2145d3aedadf0",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-11-28T23:20:37.108Z",
+            "at": "2026-12-03T19:19:26.354Z",
             "note": null
           }
         }
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-17T01:05:31.018Z",
       "last_changed_at": "2026-08-17T01:05:31.018Z",
       "method": "auto:app_availability",
@@ -160,7 +160,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-02T14:52:54.212Z",
+      "measured_at": "2026-12-03T19:19:26.354Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
