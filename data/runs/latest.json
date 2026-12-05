@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-03T19:19:26.354Z",
-  "finished_at": "2026-12-03T19:25:19.218Z",
-  "duration_ms": 352864,
+  "started_at": "2026-12-05T00:37:46.679Z",
+  "finished_at": "2026-12-05T00:43:38.278Z",
+  "duration_ms": 351599,
   "vantage_point": {
     "id": "github-actions",
     "country": "us",
@@ -10,17 +10,17 @@
   },
   "services_total": 106,
   "services_probed": 106,
-  "signals_measured": 288,
-  "signals_unknown": 116,
+  "signals_measured": 284,
+  "signals_unknown": 120,
   "changes": 0,
   "errors": [],
   "llm": {
     "calls": 0,
-    "cached": 3,
+    "cached": 2,
     "input_tokens": 0,
     "output_tokens": 0,
     "model": "claude-sonnet-5",
     "failures": 17,
-    "last_error": "Error: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfLg3fzhd45Vhmd4HfHV\"}"
+    "last_error": "Error: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chhem1XFojgiq8ZKxxoMv\"}"
   }
 }
