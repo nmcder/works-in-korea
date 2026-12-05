@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-05T00:37:46.679Z",
+      "measured_at": "2026-12-05T23:48:39.694Z",
       "first_seen_at": "2026-12-02T14:52:54.212Z",
       "last_changed_at": "2026-12-02T14:52:54.212Z",
       "method": "auto:overseas_access",
@@ -31,11 +31,11 @@
             "id": "github-actions",
             "country": "us",
             "http_status": 200,
-            "final_url": "https://www.kyobobook.co.kr/",
-            "redirected": false,
-            "elapsed_ms": 2662,
-            "body_sha256": "4255211db475c16c9326d581fd934f99406e8ac6283bd31f2807c2b7ce801249",
-            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://www.kyobobook.co.kr/newborn/kyobonotice.html",
+            "redirected": true,
+            "elapsed_ms": 2513,
+            "body_sha256": "caa953d698f15d8471d91cb8a179f87379b58a843c217fca817932de20e77c2e",
+            "content_type": "text/html",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
           }
@@ -69,7 +69,7 @@
           },
           "us·Illinois": {
             "value": "ok",
-            "at": "2026-12-02T14:52:54.212Z",
+            "at": "2026-12-05T23:48:39.694Z",
             "note": null
           },
           "us·Iowa": {
@@ -125,7 +125,7 @@
         "latin_char_ratio": 0.11,
         "hangul_char_ratio": 0.577,
         "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다.",
-        "last_attempt_at": "2026-12-05T00:37:46.679Z",
+        "last_attempt_at": "2026-12-05T23:48:39.694Z",
         "last_attempt_failed": "언어 전환 수단을 찾지 못했다"
       }
     },
@@ -149,7 +149,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-05T00:37:46.679Z",
+      "measured_at": "2026-12-05T23:48:39.694Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -168,14 +168,12 @@
     },
     "payment_gate": {
       "value": {
-        "gateways": [
-          "tosspayments"
-        ],
+        "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-05T00:37:46.679Z",
-      "first_seen_at": "2026-09-13T20:17:32.215Z",
-      "last_changed_at": "2026-09-13T20:17:32.215Z",
+      "measured_at": "2026-12-05T23:48:39.694Z",
+      "first_seen_at": "2026-12-05T23:48:39.694Z",
+      "last_changed_at": "2026-12-05T23:48:39.694Z",
       "method": "auto:payment_gate",
       "confidence": "auto",
       "evidence": {
@@ -186,14 +184,7 @@
             "scanned": true
           }
         ],
-        "detected": [
-          {
-            "id": "tosspayments",
-            "name": "토스페이먼츠",
-            "matched": "tosspayments.com",
-            "via": "url"
-          }
-        ],
+        "detected": [],
         "three_ds_matches": {
           "url": [],
           "text": []

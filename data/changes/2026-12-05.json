@@ -1,5 +1,26 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T00:37:46.679Z",
-  "changes": []
+  "generated_at": "2026-12-05T23:48:39.694Z",
+  "changes": [
+    {
+      "service_id": "kyobo",
+      "signal": "payment_gate",
+      "from": {
+        "gateways": [
+          "tosspayments"
+        ],
+        "three_ds": null
+      },
+      "to": {
+        "gateways": [],
+        "three_ds": null
+      },
+      "changed_at": "2026-12-05T23:48:39.694Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Illinois",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
 }

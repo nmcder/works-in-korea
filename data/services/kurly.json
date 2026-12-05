@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-05T00:37:46.679Z",
+      "measured_at": "2026-12-05T23:48:39.694Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.kurly.com/main",
             "redirected": true,
-            "elapsed_ms": 3322,
-            "body_sha256": "da63fc0b399adee66475572541f9c4bd186717e2d6f063b6b5d221fde93c11a9",
+            "elapsed_ms": 3709,
+            "body_sha256": "10acd73e0dfa1149a29c159db42abd146db1ede28459eb7b4d70a00c30853ced",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -69,7 +69,7 @@
           },
           "us·Illinois": {
             "value": "ok",
-            "at": "2026-12-02T14:52:54.212Z",
+            "at": "2026-12-05T23:48:39.694Z",
             "note": null
           },
           "us·Iowa": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-05T00:37:46.679Z",
+      "measured_at": "2026-12-05T23:48:39.694Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -160,7 +160,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-05T00:37:46.679Z",
+      "measured_at": "2026-12-05T23:48:39.694Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
