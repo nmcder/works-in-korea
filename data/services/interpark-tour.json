@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-05T23:48:39.694Z",
+      "measured_at": "2026-12-06T23:53:55.603Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://nol.yanolja.com/",
             "redirected": true,
-            "elapsed_ms": 4117,
-            "body_sha256": "7ba5362e399ac39f007f3705947e0a79f8e22e55d76b2bfcccc3a18abd9d9adf",
+            "elapsed_ms": 3705,
+            "body_sha256": "8a2b9bfe464d18329f2e197e62d1398fc9401170c5a767bbbf2373889bdd5659",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -84,7 +84,7 @@
           },
           "us·Illinois": {
             "value": "ok",
-            "at": "2026-12-05T23:48:39.694Z",
+            "at": "2026-12-06T23:53:55.603Z",
             "note": null
           }
         }
@@ -129,7 +129,7 @@
         "android_listed": false,
         "countries": null
       },
-      "measured_at": "2026-12-05T23:48:39.694Z",
+      "measured_at": "2026-12-06T23:53:55.603Z",
       "first_seen_at": "2026-11-03T00:28:30.015Z",
       "last_changed_at": "2026-11-03T00:28:30.015Z",
       "method": "auto:app_availability",
@@ -158,7 +158,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-05T23:48:39.694Z",
+      "measured_at": "2026-12-06T23:53:55.603Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:payment_gate",

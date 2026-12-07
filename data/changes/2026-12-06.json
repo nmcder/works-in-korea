@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T23:53:55.603Z",
+  "changes": [
+    {
+      "service_id": "danawa",
+      "signal": "payment_gate",
+      "from": {
+        "gateways": [],
+        "three_ds": null
+      },
+      "to": {
+        "gateways": [
+          "naverpay"
+        ],
+        "three_ds": null
+      },
+      "changed_at": "2026-12-06T23:53:55.603Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Illinois",
+        "ip_asn": "AS8075"
+      }
+    },
+    {
+      "service_id": "kyobo",
+      "signal": "payment_gate",
+      "from": {
+        "gateways": [],
+        "three_ds": null
+      },
+      "to": {
+        "gateways": [
+          "tosspayments"
+        ],
+        "three_ds": null
+      },
+      "changed_at": "2026-12-06T23:53:55.603Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Illinois",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
+}
