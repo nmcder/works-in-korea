@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-08T05:58:05.117Z",
+      "measured_at": "2026-12-09T03:11:35.554Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.danawa.com/",
             "redirected": false,
-            "elapsed_ms": 4198,
-            "body_sha256": "02b5a7e259da97bb1d1f092f4598254f8ae6f6c7398d3a5f99c8ee2d9bde1d4e",
+            "elapsed_ms": 5016,
+            "body_sha256": "fd239f1b8fb843775528462a317f6436e869ab48f668ba6f70305a63ff36ded9",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-01T08:19:01.000Z",
+            "at": "2026-12-09T03:11:35.554Z",
             "note": null
           },
           "us·California": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-08T05:58:05.117Z",
+      "measured_at": "2026-12-09T03:11:35.554Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -153,7 +153,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-08T05:58:05.117Z",
+      "measured_at": "2026-12-09T03:11:35.554Z",
       "first_seen_at": "2026-12-08T05:58:05.117Z",
       "last_changed_at": "2026-12-08T05:58:05.117Z",
       "method": "auto:payment_gate",

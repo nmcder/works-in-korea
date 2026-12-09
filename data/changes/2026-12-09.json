@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T03:11:35.554Z",
+  "changes": [
+    {
+      "service_id": "ridibooks",
+      "signal": "i18n_ui",
+      "from": [
+        "en",
+        "ko"
+      ],
+      "to": [
+        "en",
+        "ko",
+        "ru"
+      ],
+      "changed_at": "2026-12-09T03:11:35.554Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Virginia",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
+}
