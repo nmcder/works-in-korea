@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.hanatour.com/v2/home",
             "redirected": true,
-            "elapsed_ms": 4772,
-            "body_sha256": "a331712797bafe89a925b4fcfbdf9669e53bd91ed9ff970a8fe0ccf55da8a7bb",
+            "elapsed_ms": 4636,
+            "body_sha256": "0a8466f96fecd62921ac3525e158a275e5fca16cdbdf720b13a3bd109d572920",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -74,7 +74,7 @@
           },
           "us·Iowa": {
             "value": "ok",
-            "at": "2026-11-24T03:46:50.333Z",
+            "at": "2026-12-10T07:20:02.697Z",
             "note": null
           },
           "us·Texas": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-16T18:23:49.790Z",
       "last_changed_at": "2026-08-16T18:23:49.790Z",
       "method": "auto:app_availability",
@@ -160,7 +160,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:payment_gate",

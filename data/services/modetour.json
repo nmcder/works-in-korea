@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.modetour.com/",
             "redirected": false,
-            "elapsed_ms": 4877,
-            "body_sha256": "24d883b8fa2e6f37ae7a8f84b4295e35b2ec491cf40cf96bf1fe49fa25bf7a41",
+            "elapsed_ms": 3063,
+            "body_sha256": "e3c41e1b6c876b573db27c1809b47cf5fba7a5ce65c8a3af340310ee6e6f653e",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -74,7 +74,7 @@
           },
           "us·Iowa": {
             "value": "ok",
-            "at": "2026-11-24T03:46:50.333Z",
+            "at": "2026-12-10T07:20:02.697Z",
             "note": null
           },
           "us·Texas": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -153,7 +153,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

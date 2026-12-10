@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://global.oliveyoung.com/",
             "redirected": false,
-            "elapsed_ms": 2991,
-            "body_sha256": "6663aaba4e7ebdac7878af8fcd8f9fb40aa62994e71cd1d19a8c76610400ae06",
+            "elapsed_ms": 2712,
+            "body_sha256": "546e18fc2cd3a445f0e3245c4aefc01febccedf871dc3a384f6cd28ba9e2a3c7",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -74,7 +74,7 @@
           },
           "us·Iowa": {
             "value": "ok",
-            "at": "2026-11-24T03:46:50.333Z",
+            "at": "2026-12-10T07:20:02.697Z",
             "note": null
           },
           "us·Texas": {
@@ -100,7 +100,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -162,7 +162,9 @@
             "reason": "hints.signup_url"
           }
         ],
-        "detection_note": "DOM에서 본인인증 위젯 시그니처를 탐지한 결과다. 가입을 시도하지 않으므로 required/optional 구분은 \"대안 가입 경로가 함께 보이는가\"에 근거한 휴리스틱이며, 반증 제보로 정정 가능하다."
+        "detection_note": "DOM에서 본인인증 위젯 시그니처를 탐지한 결과다. 가입을 시도하지 않으므로 required/optional 구분은 \"대안 가입 경로가 함께 보이는가\"에 근거한 휴리스틱이며, 반증 제보로 정정 가능하다.",
+        "last_attempt_at": "2026-12-10T07:20:02.697Z",
+        "last_attempt_failed": "가입 절차가 아니라 로그인 화면으로 보임 — 가입 단계의 본인인증 여부는 판정하지 않음"
       }
     },
     "app_availability": {
@@ -171,7 +173,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -202,7 +204,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-09T03:11:35.554Z",
+      "measured_at": "2026-12-10T07:20:02.697Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -261,7 +263,9 @@
           ],
           "latin_ratio": 0.76,
           "reason": "영문 지원을 명시하는 문구를 찾음"
-        }
+        },
+        "last_attempt_at": "2026-12-10T07:20:02.697Z",
+        "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },
     "foreign_card": {
