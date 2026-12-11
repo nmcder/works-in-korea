@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-10T07:20:02.697Z",
+      "measured_at": "2026-12-11T08:52:06.350Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.daangn.com/kr/",
             "redirected": true,
-            "elapsed_ms": 3943,
-            "body_sha256": "2bfaef90dadc039200a130dc3f91176c5d7542a69f667d9ddd116e94f9f309ac",
+            "elapsed_ms": 3403,
+            "body_sha256": "acb16eb5e7e9a5599911e6d0898916a1c99942b5c0d557e110d2d7f81f8d9001",
             "content_type": "text/html",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -84,7 +84,7 @@
           },
           "us·Georgia": {
             "value": "ok",
-            "at": "2026-11-12T00:00:44.056Z",
+            "at": "2026-12-11T08:52:06.350Z",
             "note": null
           },
           "us·Oregon": {
@@ -101,7 +101,7 @@
         "ja",
         "ko"
       ],
-      "measured_at": "2026-12-10T07:20:02.697Z",
+      "measured_at": "2026-12-11T08:52:06.350Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -128,8 +128,8 @@
           }
         ],
         "accept_language_responsive": true,
-        "latin_char_ratio": 0.03,
-        "hangul_char_ratio": 0.617,
+        "latin_char_ratio": 0.031,
+        "hangul_char_ratio": 0.616,
         "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
       }
     },
@@ -153,7 +153,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-10T07:20:02.697Z",
+      "measured_at": "2026-12-11T08:52:06.350Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -182,7 +182,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-10T07:20:02.697Z",
+      "measured_at": "2026-12-11T08:52:06.350Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
