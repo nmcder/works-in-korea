@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-11T08:52:06.350Z",
+      "measured_at": "2026-12-12T09:08:59.898Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.kakaomobility.com/",
             "redirected": false,
-            "elapsed_ms": 3736,
+            "elapsed_ms": 3300,
             "body_sha256": "383754b003c415939373bfa3b3e5faa2fda08c2b496fe798153f6a565920a498",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
@@ -54,7 +54,7 @@
           },
           "us·California": {
             "value": "ok",
-            "at": "2026-12-08T05:58:05.117Z",
+            "at": "2026-12-12T09:08:59.898Z",
             "note": null
           },
           "us·Wyoming": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-11T08:52:06.350Z",
+      "measured_at": "2026-12-12T09:08:59.898Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -160,7 +160,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-11T08:52:06.350Z",
+      "measured_at": "2026-12-12T09:08:59.898Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
