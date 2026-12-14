@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-13T07:18:14.452Z",
+      "measured_at": "2026-12-14T07:22:10.316Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://nol.yanolja.com/",
             "redirected": true,
-            "elapsed_ms": 3876,
-            "body_sha256": "3c944111bf647731dd2a0a65400c692b86d13ad6b7253cef89766b8d1f5337d6",
+            "elapsed_ms": 3901,
+            "body_sha256": "64c32e8c06e3d98dac3079600046816997816f0cdc48f064e512200ae9df5271",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-09T03:11:35.554Z",
+            "at": "2026-12-14T07:22:10.316Z",
             "note": null
           },
           "us·Wyoming": {
@@ -129,7 +129,7 @@
         "android_listed": false,
         "countries": null
       },
-      "measured_at": "2026-12-13T07:18:14.452Z",
+      "measured_at": "2026-12-14T07:22:10.316Z",
       "first_seen_at": "2026-11-03T00:28:30.015Z",
       "last_changed_at": "2026-11-03T00:28:30.015Z",
       "method": "auto:app_availability",
@@ -158,7 +158,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-13T07:18:14.452Z",
+      "measured_at": "2026-12-14T07:22:10.316Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:payment_gate",
