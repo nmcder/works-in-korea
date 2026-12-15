@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://global.oliveyoung.com/",
             "redirected": false,
-            "elapsed_ms": 2632,
-            "body_sha256": "9ff7b2288ffffc4e5924cabf5a36c05181139e2dfa7f8d9910b3622378e62e5b",
+            "elapsed_ms": 2746,
+            "body_sha256": "4b781bea02c5e3a8c445a5639ee9582c9765cae6de7018bd0d80a34a0be87c31",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -64,7 +64,7 @@
           },
           "us·Washington": {
             "value": "ok",
-            "at": "2026-10-21T21:14:07.515Z",
+            "at": "2026-12-15T13:41:31.754Z",
             "note": null
           },
           "us·Illinois": {
@@ -100,7 +100,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -127,21 +127,21 @@
           }
         ],
         "accept_language_responsive": true,
-        "latin_char_ratio": 0.794,
+        "latin_char_ratio": 0.795,
         "hangul_char_ratio": 0,
         "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
       }
     },
     "signup_phone_auth": {
       "value": "not_required",
-      "measured_at": "2026-12-13T07:18:14.452Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T04:28:31.541Z",
       "last_changed_at": "2026-08-15T04:28:31.541Z",
       "method": "auto:signup_phone_auth",
       "confidence": "auto",
       "evidence": {
         "signup_url": "https://global.oliveyoung.com/member/join?prePage=/",
-        "final_url": "https://global.oliveyoung.com/global/join/verify?prePage=%2F&guestId=4cf47dd5-97bb-4b97-9b95-dc3b9999eec5&isAppsflyerDeepLinkParamsFeatureOn=true&isAffiliateHeaderSearchRenewalGateOn=true&isRecommendationSectionFeatureOn=true&isAndroidSdk36MetaFixGateOn=true&isWebShareApiTestFeatureOn=false&isOyLogNativeBridgeGateOn=true&isOyLogGateOn=true&isCreatableConversionPixelGateOn=true&isDisplayPriceRangeUiFeatureOn=true&isAmplitudeUtmImprovementFeatureOn=true&isCpnMaxDiscountValueGateOn=true&isCreatableCookieDomainGateOn=true&isAmplitudeForceReidentifyGateOn=true&isNewPdpFreeGiftsApiFeatureOn=false&cornerOrderExperiment=%5B%22bestSeller%22%2C%22chosenForYou%22%2C%22featuredBrands%22%2C%22ourPicks%22%2C%22recommendationMD%22%2C%22brandVideo%22%2C%22kpop%22%5D&isAfPurchaseEventChangeFeatureOn=true&isCreatablePixelGateOn=true&isForceUpdateAndroidGateOn=false&isAffiliateCookieProcessGateOn=true&isGa4QuantityNumberTypeGateOn=true&isCreatableConsentOk=true&hashedMbrNoForStat=&searchCountryPath=global",
+        "final_url": "https://global.oliveyoung.com/global/join/verify?prePage=%2F&guestId=7f008e5b-bc82-4f0f-b495-13349a6defd7&isAppsflyerDeepLinkParamsFeatureOn=true&isAffiliateHeaderSearchRenewalGateOn=true&isRecommendationSectionFeatureOn=true&isAndroidSdk36MetaFixGateOn=true&isWebShareApiTestFeatureOn=false&isOyLogNativeBridgeGateOn=true&isOyLogGateOn=true&isCreatableConversionPixelGateOn=true&isDisplayPriceRangeUiFeatureOn=true&isAmplitudeUtmImprovementFeatureOn=true&isCpnMaxDiscountValueGateOn=true&isCreatableCookieDomainGateOn=true&isAmplitudeForceReidentifyGateOn=true&isNewPdpFreeGiftsApiFeatureOn=false&cornerOrderExperiment=%5B%22bestSeller%22%2C%22chosenForYou%22%2C%22featuredBrands%22%2C%22ourPicks%22%2C%22recommendationMD%22%2C%22brandVideo%22%2C%22kpop%22%5D&isAfPurchaseEventChangeFeatureOn=true&isCreatablePixelGateOn=true&isForceUpdateAndroidGateOn=false&isAffiliateCookieProcessGateOn=true&isGa4QuantityNumberTypeGateOn=true&isCreatableConsentOk=true&hashedMbrNoForStat=&searchCountryPath=global",
         "http_status": 200,
         "page_kind": "combined",
         "signup_markers": [
@@ -162,9 +162,7 @@
             "reason": "hints.signup_url"
           }
         ],
-        "detection_note": "DOM에서 본인인증 위젯 시그니처를 탐지한 결과다. 가입을 시도하지 않으므로 required/optional 구분은 \"대안 가입 경로가 함께 보이는가\"에 근거한 휴리스틱이며, 반증 제보로 정정 가능하다.",
-        "last_attempt_at": "2026-12-14T07:22:10.316Z",
-        "last_attempt_failed": "가입 절차가 아니라 로그인 화면으로 보임 — 가입 단계의 본인인증 여부는 판정하지 않음"
+        "detection_note": "DOM에서 본인인증 위젯 시그니처를 탐지한 결과다. 가입을 시도하지 않으므로 required/optional 구분은 \"대안 가입 경로가 함께 보이는가\"에 근거한 휴리스틱이며, 반증 제보로 정정 가능하다."
       }
     },
     "app_availability": {
@@ -173,7 +171,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -204,7 +202,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -264,7 +262,7 @@
           "latin_ratio": 0.76,
           "reason": "영문 지원을 명시하는 문구를 찾음"
         },
-        "last_attempt_at": "2026-12-14T07:22:10.316Z",
+        "last_attempt_at": "2026-12-15T13:41:31.754Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },

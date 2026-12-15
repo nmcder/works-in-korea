@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-12-02T14:52:54.212Z",
       "last_changed_at": "2026-12-02T14:52:54.212Z",
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.kyobobook.co.kr/",
             "redirected": false,
-            "elapsed_ms": 3365,
-            "body_sha256": "97aa8532edd35ef645c5d99792606e18bb555639f45a36fc456a1b321bcefdf5",
+            "elapsed_ms": 2736,
+            "body_sha256": "081986e1e843a465eabdfc0073dd5da1f8d01936acf84db24df26ff78ab76109",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -64,7 +64,7 @@
           },
           "us·Washington": {
             "value": "ok",
-            "at": "2026-10-21T21:14:07.515Z",
+            "at": "2026-12-15T13:41:31.754Z",
             "note": null
           },
           "us·Illinois": {
@@ -100,7 +100,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-10T07:20:02.697Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-11-20T23:39:56.758Z",
       "last_changed_at": "2026-11-20T23:39:56.758Z",
       "method": "auto:i18n_ui",
@@ -122,11 +122,9 @@
           }
         ],
         "accept_language_responsive": true,
-        "latin_char_ratio": 0.093,
-        "hangul_char_ratio": 0.602,
-        "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다.",
-        "last_attempt_at": "2026-12-14T07:22:10.316Z",
-        "last_attempt_failed": "언어 전환 수단을 찾지 못했다"
+        "latin_char_ratio": 0.098,
+        "hangul_char_ratio": 0.601,
+        "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
       }
     },
     "signup_phone_auth": {
@@ -149,7 +147,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -173,7 +171,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-12-06T23:53:55.603Z",
       "last_changed_at": "2026-12-06T23:53:55.603Z",
       "method": "auto:payment_gate",

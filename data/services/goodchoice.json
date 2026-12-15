@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.yeogi.com/",
             "redirected": false,
-            "elapsed_ms": 2564,
-            "body_sha256": "b84c29323fcea77d7af0900f49cb3b5f16aa1d608a8a232808cd1947517f0004",
+            "elapsed_ms": 2624,
+            "body_sha256": "757f0c8fe024700e99d8f080cb914684269e68415b92377f861127823a867fa5",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -64,7 +64,7 @@
           },
           "us·Washington": {
             "value": "ok",
-            "at": "2026-10-21T21:14:07.515Z",
+            "at": "2026-12-15T13:41:31.754Z",
             "note": null
           },
           "us·Illinois": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -164,7 +164,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-14T07:22:10.316Z",
+      "measured_at": "2026-12-15T13:41:31.754Z",
       "first_seen_at": "2026-11-17T01:32:42.422Z",
       "last_changed_at": "2026-11-17T01:32:42.422Z",
       "method": "auto:payment_gate",
