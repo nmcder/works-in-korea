@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-15T13:41:31.754Z",
+      "measured_at": "2026-12-16T08:22:13.336Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.kbanknow.com/web/web-home/home/main",
             "redirected": true,
-            "elapsed_ms": 4422,
+            "elapsed_ms": 3900,
             "body_sha256": "f1cfa3a64d796e5b83048cd8f2c4e2f1358469c516aa34c819b348193a52847a",
             "content_type": "text/html",
             "geo_block_markers": [],
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-05T00:37:46.679Z",
+            "at": "2026-12-16T08:22:13.336Z",
             "note": null
           }
         }
@@ -100,7 +100,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-15T13:41:31.754Z",
+      "measured_at": "2026-12-16T08:22:13.336Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -149,7 +149,7 @@
           }
         ],
         "hint": "가입 화면으로 직접 들어가는 주소를 hints.signup_url 에 넣으면 측정된다",
-        "last_attempt_at": "2026-12-15T13:41:31.754Z",
+        "last_attempt_at": "2026-12-16T08:22:13.336Z",
         "last_attempt_failed": "가입 절차가 아니라 로그인 화면으로 보임 — 가입 단계의 본인인증 여부는 판정하지 않음"
       }
     },
@@ -159,7 +159,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-15T13:41:31.754Z",
+      "measured_at": "2026-12-16T08:22:13.336Z",
       "first_seen_at": "2026-08-16T18:23:49.790Z",
       "last_changed_at": "2026-08-16T18:23:49.790Z",
       "method": "auto:app_availability",
@@ -188,7 +188,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-15T13:41:31.754Z",
+      "measured_at": "2026-12-16T08:22:13.336Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

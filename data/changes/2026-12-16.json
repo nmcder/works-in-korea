@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:22:13.336Z",
+  "changes": [
+    {
+      "service_id": "naver",
+      "signal": "i18n_ui",
+      "from": [
+        "en",
+        "ko"
+      ],
+      "to": [
+        "en",
+        "ko",
+        "th"
+      ],
+      "changed_at": "2026-12-16T08:22:13.336Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Oregon",
+        "ip_asn": "AS16509"
+      }
+    }
+  ]
+}
