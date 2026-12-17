@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-16T23:44:34.602Z",
+      "measured_at": "2026-12-17T21:45:56.461Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.tadatada.com/",
             "redirected": true,
-            "elapsed_ms": 2300,
+            "elapsed_ms": 2378,
             "body_sha256": "c72b0c8f16b264c2b5820eff9eb5c860db0de6136e50a776f4e92687da2a04e5",
             "content_type": "text/html",
             "geo_block_markers": [],
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-16T23:44:34.602Z",
+            "at": "2026-12-17T21:45:56.461Z",
             "note": null
           },
           "us·California": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-16T23:44:34.602Z",
+      "measured_at": "2026-12-17T21:45:56.461Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -160,7 +160,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-16T23:44:34.602Z",
+      "measured_at": "2026-12-17T21:45:56.461Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
