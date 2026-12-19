@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-18T21:34:11.832Z",
+      "measured_at": "2026-12-19T20:51:38.998Z",
       "first_seen_at": "2026-08-18T18:35:04.087Z",
       "last_changed_at": "2026-08-18T18:35:04.087Z",
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.wooribank.com/",
             "redirected": false,
-            "elapsed_ms": 3631,
+            "elapsed_ms": 3911,
             "body_sha256": "2315fc18e2ae37093eaa5003ae5ea57cef965254a550f109ee571a7927e3ac4b",
             "content_type": "text/html",
             "geo_block_markers": [],
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-18T21:34:11.832Z",
+            "at": "2026-12-19T20:51:38.998Z",
             "note": null
           },
           "us·California": {
@@ -132,7 +132,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-18T21:34:11.832Z",
+      "measured_at": "2026-12-19T20:51:38.998Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -161,7 +161,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-18T21:34:11.832Z",
+      "measured_at": "2026-12-19T20:51:38.998Z",
       "first_seen_at": "2026-08-18T18:35:04.087Z",
       "last_changed_at": "2026-08-18T18:35:04.087Z",
       "method": "auto:payment_gate",
