@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-19T20:51:38.998Z",
+      "measured_at": "2026-12-20T21:03:52.857Z",
       "first_seen_at": "2026-08-18T18:35:04.087Z",
       "last_changed_at": "2026-08-18T18:35:04.087Z",
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.gov.kr/",
             "redirected": false,
-            "elapsed_ms": 2978,
+            "elapsed_ms": 2935,
             "body_sha256": "a02bc1a277f1ebba1955b7b04b28cbcb50d7c70d242f6c0360643d3169919fb5",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [],
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-19T20:51:38.998Z",
+            "at": "2026-12-20T21:03:52.857Z",
             "note": null
           },
           "us·California": {
@@ -133,7 +133,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-19T20:51:38.998Z",
+      "measured_at": "2026-12-20T21:03:52.857Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -162,7 +162,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-19T20:51:38.998Z",
+      "measured_at": "2026-12-20T21:03:52.857Z",
       "first_seen_at": "2026-08-18T18:35:04.087Z",
       "last_changed_at": "2026-08-18T18:35:04.087Z",
       "method": "auto:payment_gate",

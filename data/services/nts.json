@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-19T20:51:38.998Z",
+      "measured_at": "2026-12-20T21:03:52.857Z",
       "first_seen_at": "2026-08-18T18:35:04.087Z",
       "last_changed_at": "2026-08-18T18:35:04.087Z",
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.nts.go.kr/",
             "redirected": false,
-            "elapsed_ms": 5560,
+            "elapsed_ms": 5323,
             "body_sha256": "343a4dd8a9aef9f4e13a9b3d1d971198f23303ef5c6e9eea2f9d7c06c58ee45c",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [],
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-19T20:51:38.998Z",
+            "at": "2026-12-20T21:03:52.857Z",
             "note": null
           },
           "us·California": {
@@ -137,7 +137,7 @@
         "not_measured": "앱 ID 미상",
         "hint": "data/seeds/services.seed.json 의 hints.ios_app_id / hints.android_package 를 채우면 측정된다",
         "method_limitation": "국가별 출시 여부는 측정하지 않는다. iTunes lookup(country=), apps.apple.com 스토어프론트 페이지, play.google.com(gl=) 세 경로 모두 앱의 존재 여부만 반영하고 배포 국가를 구분하지 않는 것을 2026-08-15에 확인했다 (한국 전용으로 보이는 앱도 모든 국가에서 동일 응답). 추측으로 채우지 않고 countries=null 로 남긴다.",
-        "last_attempt_at": "2026-12-19T20:51:38.998Z",
+        "last_attempt_at": "2026-12-20T21:03:52.857Z",
         "last_attempt_failed": "앱 ID 미상"
       }
     },
@@ -146,7 +146,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-19T20:51:38.998Z",
+      "measured_at": "2026-12-20T21:03:52.857Z",
       "first_seen_at": "2026-08-18T18:35:04.087Z",
       "last_changed_at": "2026-08-18T18:35:04.087Z",
       "method": "auto:payment_gate",
