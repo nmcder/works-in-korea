@@ -48,7 +48,7 @@
             "note": "요청이 거부됐으나 사유가 지역 차단인지 봇 차단(UA/데이터센터 IP)인지 구분할 수 없다. 해외 차단으로 단정하지 않는다 — 실제 브라우저 접속 결과 제보로 확정할 항목이다."
           }
         },
-        "last_attempt_at": "2026-12-22T00:02:02.964Z",
+        "last_attempt_at": "2026-12-22T22:44:09.330Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },
@@ -101,7 +101,7 @@
           }
         ],
         "detection_note": "DOM에서 본인인증 위젯 시그니처를 탐지한 결과다. 가입을 시도하지 않으므로 required/optional 구분은 \"대안 가입 경로가 함께 보이는가\"에 근거한 휴리스틱이며, 반증 제보로 정정 가능하다.",
-        "last_attempt_at": "2026-12-22T00:02:02.964Z",
+        "last_attempt_at": "2026-12-22T22:44:09.330Z",
         "last_attempt_failed": "robots: robots-unavailable(robots.txt 응답 599)"
       }
     },
@@ -111,7 +111,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -153,7 +153,7 @@
           }
         ],
         "note": "차단·오류 페이지는 근거로 쓰지 않는다. \"PG 없음\"이 아니라 \"측정 못 함\"이다.",
-        "last_attempt_at": "2026-12-22T00:02:02.964Z",
+        "last_attempt_at": "2026-12-22T22:44:09.330Z",
         "last_attempt_failed": "정상 응답을 받은 페이지가 없어 스캔하지 못함"
       }
     },

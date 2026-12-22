@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-20T21:03:52.857Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.payco.com/",
             "redirected": false,
-            "elapsed_ms": 3348,
+            "elapsed_ms": 2985,
             "body_sha256": "974e8f61346f1d465b58b90f9eaadbc50172a2c87101b1f948c5477a2566a357",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [],
@@ -89,12 +89,10 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-16T08:22:13.336Z",
+            "at": "2026-12-22T22:44:09.330Z",
             "note": null
           }
-        },
-        "last_attempt_at": "2026-12-22T00:02:02.964Z",
-        "last_attempt_failed": "unknown 으로 돌아옴"
+        }
       }
     },
     "i18n_ui": {
@@ -145,7 +143,7 @@
           }
         ],
         "detection_note": "DOM에서 본인인증 위젯 시그니처를 탐지한 결과다. 가입을 시도하지 않으므로 required/optional 구분은 \"대안 가입 경로가 함께 보이는가\"에 근거한 휴리스틱이며, 반증 제보로 정정 가능하다.",
-        "last_attempt_at": "2026-12-22T00:02:02.964Z",
+        "last_attempt_at": "2026-12-22T22:44:09.330Z",
         "last_attempt_failed": "robots: robots-unavailable(robots.txt 응답 599)"
       }
     },
@@ -155,7 +153,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -186,7 +184,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-20T21:03:52.857Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -212,9 +210,7 @@
           "text": []
         },
         "scope_note": "공개 페이지만 스캔한다. 결제 페이지가 로그인 뒤에 있으면 gateways가 비는 것이 정상이며, 이는 \"PG가 없다\"는 뜻이 아니라 \"공개 범위에서 탐지되지 않았다\"는 뜻이다.",
-        "payment_attempt": "never",
-        "last_attempt_at": "2026-12-22T00:02:02.964Z",
-        "last_attempt_failed": "정상 응답을 받은 페이지가 없어 스캔하지 못함"
+        "payment_attempt": "never"
       }
     },
     "support_en": {

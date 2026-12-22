@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "blocked",
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-12-22T00:02:02.964Z",
       "last_changed_at": "2026-12-22T00:02:02.964Z",
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://mfront.homeplus.co.kr/",
             "redirected": true,
-            "elapsed_ms": 3609,
+            "elapsed_ms": 3755,
             "body_sha256": "fe15d490dbf0b8e4c21b5cc802bb3e1e545a589634698081bd292304dc619e69",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [
@@ -91,7 +91,7 @@
           },
           "us·Oregon": {
             "value": "blocked",
-            "at": "2026-12-22T00:02:02.964Z",
+            "at": "2026-12-22T22:44:09.330Z",
             "note": "본문이 지역(국가) 제한을 명시함"
           }
         }
@@ -102,7 +102,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -144,7 +144,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -173,7 +173,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -229,7 +229,7 @@
           "reason": "명시적 문구 없음 — 휴리스틱만으로는 판정하지 않는다"
         },
         "reused": "고객지원 페이지 내용이 지난 측정과 동일해 재분류하지 않음 (LLM 호출 생략)",
-        "last_attempt_at": "2026-12-22T00:02:02.964Z",
+        "last_attempt_at": "2026-12-22T22:44:09.330Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },

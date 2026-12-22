@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:overseas_access",
@@ -31,11 +31,11 @@
             "id": "github-actions",
             "country": "us",
             "http_status": 200,
-            "final_url": "https://tour.interpark.com/",
-            "redirected": false,
-            "elapsed_ms": 3236,
-            "body_sha256": "1c03a346733dc1d77d03c571a98498e14bc9a48543ec88fbd249349aec578ca4",
-            "content_type": "text/html",
+            "final_url": "https://nol.yanolja.com/",
+            "redirected": true,
+            "elapsed_ms": 3719,
+            "body_sha256": "04c8cd1455517c83483c9ce886a3539498f1251f6435646614a831345b170582",
+            "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
           }
@@ -79,7 +79,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-22T00:02:02.964Z",
+            "at": "2026-12-22T22:44:09.330Z",
             "note": null
           },
           "us·Illinois": {
@@ -134,7 +134,7 @@
         "android_listed": false,
         "countries": null
       },
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-11-03T00:28:30.015Z",
       "last_changed_at": "2026-11-03T00:28:30.015Z",
       "method": "auto:app_availability",
@@ -163,7 +163,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-22T00:02:02.964Z",
+      "measured_at": "2026-12-22T22:44:09.330Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:payment_gate",
