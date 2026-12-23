@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-22T22:44:09.330Z",
+      "measured_at": "2026-12-23T22:32:51.358Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://nol.yanolja.com/",
             "redirected": true,
-            "elapsed_ms": 3719,
-            "body_sha256": "04c8cd1455517c83483c9ce886a3539498f1251f6435646614a831345b170582",
+            "elapsed_ms": 4004,
+            "body_sha256": "fd4d77c1dad74acd2ef645e257786c21860ce567e9928a0dd3a36b88417bef6b",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -84,7 +84,7 @@
           },
           "us·Illinois": {
             "value": "ok",
-            "at": "2026-12-06T23:53:55.603Z",
+            "at": "2026-12-23T22:32:51.358Z",
             "note": null
           },
           "us·Washington": {
@@ -134,7 +134,7 @@
         "android_listed": false,
         "countries": null
       },
-      "measured_at": "2026-12-22T22:44:09.330Z",
+      "measured_at": "2026-12-23T22:32:51.358Z",
       "first_seen_at": "2026-11-03T00:28:30.015Z",
       "last_changed_at": "2026-11-03T00:28:30.015Z",
       "method": "auto:app_availability",
@@ -163,7 +163,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-22T22:44:09.330Z",
+      "measured_at": "2026-12-23T22:32:51.358Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:payment_gate",
