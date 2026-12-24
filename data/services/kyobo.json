@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-23T22:32:51.358Z",
+      "measured_at": "2026-12-24T22:28:30.929Z",
       "first_seen_at": "2026-12-02T14:52:54.212Z",
       "last_changed_at": "2026-12-02T14:52:54.212Z",
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.kyobobook.co.kr/",
             "redirected": false,
-            "elapsed_ms": 3012,
-            "body_sha256": "62be3bf6cca78c612b7f0a6cfc2439cf8ac1add9d7d67e6fd4db937d801ea669",
+            "elapsed_ms": 3133,
+            "body_sha256": "424f73e63c34bb77caa3d54cb3b8f233777d33f6822f28c5c5cd3ab4c63b872d",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-20T21:03:52.857Z",
+            "at": "2026-12-24T22:28:30.929Z",
             "note": null
           },
           "us·California": {
@@ -97,12 +97,12 @@
     },
     "i18n_ui": {
       "value": [
-        "en",
+        "ja",
         "ko"
       ],
-      "measured_at": "2026-12-22T00:02:02.964Z",
-      "first_seen_at": "2026-11-20T23:39:56.758Z",
-      "last_changed_at": "2026-11-20T23:39:56.758Z",
+      "measured_at": "2026-12-24T22:28:30.929Z",
+      "first_seen_at": "2026-12-24T22:28:30.929Z",
+      "last_changed_at": "2026-12-24T22:28:30.929Z",
       "method": "auto:i18n_ui",
       "confidence": "auto",
       "evidence": {
@@ -122,11 +122,9 @@
           }
         ],
         "accept_language_responsive": true,
-        "latin_char_ratio": 0.092,
-        "hangul_char_ratio": 0.589,
-        "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다.",
-        "last_attempt_at": "2026-12-23T22:32:51.358Z",
-        "last_attempt_failed": "언어 전환 수단을 찾지 못했다"
+        "latin_char_ratio": 0.096,
+        "hangul_char_ratio": 0.603,
+        "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
       }
     },
     "signup_phone_auth": {
@@ -149,7 +147,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-23T22:32:51.358Z",
+      "measured_at": "2026-12-24T22:28:30.929Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -173,7 +171,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-23T22:32:51.358Z",
+      "measured_at": "2026-12-24T22:28:30.929Z",
       "first_seen_at": "2026-12-06T23:53:55.603Z",
       "last_changed_at": "2026-12-06T23:53:55.603Z",
       "method": "auto:payment_gate",

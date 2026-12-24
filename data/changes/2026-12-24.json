@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T22:28:30.929Z",
+  "changes": [
+    {
+      "service_id": "hanatour",
+      "signal": "overseas_access",
+      "from": "ok",
+      "to": "degraded",
+      "changed_at": "2026-12-24T22:28:30.929Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Virginia",
+        "ip_asn": "AS8075"
+      }
+    },
+    {
+      "service_id": "kyobo",
+      "signal": "i18n_ui",
+      "from": [
+        "en",
+        "ko"
+      ],
+      "to": [
+        "ja",
+        "ko"
+      ],
+      "changed_at": "2026-12-24T22:28:30.929Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Virginia",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
+}
