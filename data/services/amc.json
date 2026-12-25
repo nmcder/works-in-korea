@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-24T22:28:30.929Z",
+      "measured_at": "2026-12-25T22:27:58.755Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.amc.seoul.kr/asan/main.do",
             "redirected": true,
-            "elapsed_ms": 8685,
+            "elapsed_ms": 4358,
             "body_sha256": "77394cdd65f058153e32c9b2eb9911bd93689401d564d311fb142ea4fab67da7",
             "content_type": "text/html; charset=UTF-8",
             "geo_block_markers": [],
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-22T22:44:09.330Z",
+            "at": "2026-12-25T22:27:58.755Z",
             "note": null
           }
         }
@@ -104,7 +104,7 @@
         "ru",
         "zh"
       ],
-      "measured_at": "2026-12-24T22:28:30.929Z",
+      "measured_at": "2026-12-25T22:27:58.755Z",
       "first_seen_at": "2026-08-16T11:45:03.019Z",
       "last_changed_at": "2026-08-16T11:45:03.019Z",
       "method": "auto:i18n_ui",
@@ -132,11 +132,6 @@
         "english_url_checks": [
           {
             "url": "https://www.amc.seoul.kr/en",
-            "status": null,
-            "ok": false
-          },
-          {
-            "url": "https://www.amc.seoul.kr/en/",
             "status": 200,
             "ok": true
           }
@@ -149,7 +144,7 @@
     },
     "signup_phone_auth": {
       "value": "not_required",
-      "measured_at": "2026-12-24T22:28:30.929Z",
+      "measured_at": "2026-12-25T22:27:58.755Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:signup_phone_auth",
@@ -187,7 +182,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-24T22:28:30.929Z",
+      "measured_at": "2026-12-25T22:27:58.755Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -209,7 +204,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-24T22:28:30.929Z",
+      "measured_at": "2026-12-25T22:27:58.755Z",
       "first_seen_at": "2026-08-17T18:34:29.140Z",
       "last_changed_at": "2026-08-17T18:34:29.140Z",
       "method": "auto:payment_gate",
