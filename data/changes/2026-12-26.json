@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T21:22:04.497Z",
+  "changes": [
+    {
+      "service_id": "naver",
+      "signal": "overseas_access",
+      "from": "ok",
+      "to": "blocked",
+      "changed_at": "2026-12-26T21:22:04.497Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "Virginia",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
+}

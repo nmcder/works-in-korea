@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-25T22:27:58.755Z",
+      "measured_at": "2026-12-26T21:22:04.497Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.yes24.com/Main/default.aspx",
             "redirected": true,
-            "elapsed_ms": 4708,
-            "body_sha256": "b2b3500cfc9640e28fb64bf71bb400b9d0c3b50f187117c3d9308d9ec1e52ec2",
+            "elapsed_ms": 5650,
+            "body_sha256": "43851ca1169dc6ab0ed2dc36dcf83814a3e08145f8c4b54a08869c2393160477",
             "content_type": "text/html; charset=ks_c_5601-1987",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -49,7 +49,7 @@
           },
           "us·Virginia": {
             "value": "ok",
-            "at": "2026-12-24T22:28:30.929Z",
+            "at": "2026-12-26T21:22:04.497Z",
             "note": null
           },
           "us·California": {
@@ -100,7 +100,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-25T22:27:58.755Z",
+      "measured_at": "2026-12-26T21:22:04.497Z",
       "first_seen_at": "2026-08-16T11:45:03.019Z",
       "last_changed_at": "2026-08-16T11:45:03.019Z",
       "method": "auto:i18n_ui",
@@ -148,7 +148,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-25T22:27:58.755Z",
+      "measured_at": "2026-12-26T21:22:04.497Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -179,7 +179,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-25T22:27:58.755Z",
+      "measured_at": "2026-12-26T21:22:04.497Z",
       "first_seen_at": "2026-10-25T20:21:50.936Z",
       "last_changed_at": "2026-10-25T20:21:50.936Z",
       "method": "auto:payment_gate",
