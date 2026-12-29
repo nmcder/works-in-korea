@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-27T21:52:25.383Z",
+      "measured_at": "2026-12-29T01:28:20.758Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.kurly.com/main",
             "redirected": true,
-            "elapsed_ms": 2909,
-            "body_sha256": "f2ab6a737c949b693d077ae0575fb42f3c3acca444f851daee6ba1d510c6b98e",
+            "elapsed_ms": 2999,
+            "body_sha256": "5db70c31f5b229ea19b15b2f16d1f9f3492459823189c12766e207bb07c3aef7",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -54,7 +54,7 @@
           },
           "us·California": {
             "value": "ok",
-            "at": "2026-12-12T09:08:59.898Z",
+            "at": "2026-12-29T01:28:20.758Z",
             "note": null
           },
           "us·Wyoming": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-27T21:52:25.383Z",
+      "measured_at": "2026-12-29T01:28:20.758Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -160,7 +160,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-27T21:52:25.383Z",
+      "measured_at": "2026-12-29T01:28:20.758Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

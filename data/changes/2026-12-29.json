@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T01:28:20.758Z",
+  "changes": [
+    {
+      "service_id": "kyobo",
+      "signal": "i18n_ui",
+      "from": [
+        "ja",
+        "ko"
+      ],
+      "to": [
+        "en",
+        "ja",
+        "ko"
+      ],
+      "changed_at": "2026-12-29T01:28:20.758Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "California",
+        "ip_asn": "AS8075"
+      }
+    },
+    {
+      "service_id": "snuh",
+      "signal": "i18n_ui",
+      "from": [
+        "en",
+        "ko",
+        "mn",
+        "ru",
+        "th",
+        "vi",
+        "zh"
+      ],
+      "to": [
+        "en",
+        "ko"
+      ],
+      "changed_at": "2026-12-29T01:28:20.758Z",
+      "vantage_point": {
+        "country": "us",
+        "region": "California",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
+}
