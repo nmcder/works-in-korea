@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-29T01:28:20.758Z",
+      "measured_at": "2026-12-29T23:03:33.201Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.yeogi.com/",
             "redirected": false,
-            "elapsed_ms": 2612,
-            "body_sha256": "668acb7e3a98a0e48b65029ea8ff6faab35441f5d1fee35493f428de5d24e0b3",
+            "elapsed_ms": 2759,
+            "body_sha256": "2de2dac56d08e10e4b815fc37765eebbcf263606b9cb04861474e350a9ceb1a9",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -54,7 +54,7 @@
           },
           "us·California": {
             "value": "ok",
-            "at": "2026-12-29T01:28:20.758Z",
+            "at": "2026-12-29T23:03:33.201Z",
             "note": null
           },
           "us·Wyoming": {
@@ -131,7 +131,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-29T01:28:20.758Z",
+      "measured_at": "2026-12-29T23:03:33.201Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -164,7 +164,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-29T01:28:20.758Z",
+      "measured_at": "2026-12-29T23:03:33.201Z",
       "first_seen_at": "2026-11-17T01:32:42.422Z",
       "last_changed_at": "2026-11-17T01:32:42.422Z",
       "method": "auto:payment_gate",
