@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T02:47:26.950Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "us",
+            "country": "ca",
             "http_status": 200,
             "final_url": "https://english.visitkorea.or.kr/svc/main/index.do",
             "redirected": true,
-            "elapsed_ms": 3644,
-            "body_sha256": "b40902d5819837aa33a769f5f9b3efd899f829e80ce1e5698bf91473359be425",
+            "elapsed_ms": 3964,
+            "body_sha256": "055fd43b33e08668a262acf68bcd71967cdb8b638c4327979dab3e510c3ec6ba",
             "content_type": "text/html;charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -91,6 +91,11 @@
             "value": "ok",
             "at": "2026-12-25T22:27:58.755Z",
             "note": null
+          },
+          "ca·Quebec": {
+            "value": "ok",
+            "at": "2026-12-30T23:15:22.326Z",
+            "note": null
           }
         }
       }
@@ -107,7 +112,7 @@
         "th",
         "zh"
       ],
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-16T11:45:03.019Z",
       "last_changed_at": "2026-08-16T11:45:03.019Z",
       "method": "auto:i18n_ui",
@@ -186,7 +191,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -215,7 +220,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T02:47:26.950Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -276,7 +281,7 @@
           "reason": "명시적 문구 없음 — 휴리스틱만으로는 판정하지 않는다"
         },
         "reused": "고객지원 페이지 내용이 지난 측정과 동일해 재분류하지 않음 (LLM 호출 생략)",
-        "last_attempt_at": "2026-12-29T23:03:33.201Z",
+        "last_attempt_at": "2026-12-30T23:15:22.326Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },

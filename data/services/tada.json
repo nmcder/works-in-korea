@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,11 +29,11 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "us",
+            "country": "ca",
             "http_status": 200,
             "final_url": "https://www.tadatada.com/",
             "redirected": true,
-            "elapsed_ms": 2345,
+            "elapsed_ms": 2378,
             "body_sha256": "8bc79a460a09709f2b742799f56ba44d624756fc708e52c7ca8fb47488f972b8",
             "content_type": "text/html",
             "geo_block_markers": [],
@@ -91,6 +91,11 @@
             "value": "ok",
             "at": "2026-12-25T22:27:58.755Z",
             "note": null
+          },
+          "ca·Quebec": {
+            "value": "ok",
+            "at": "2026-12-30T23:15:22.326Z",
+            "note": null
           }
         }
       }
@@ -131,7 +136,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -160,7 +165,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

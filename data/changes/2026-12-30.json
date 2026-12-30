@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T23:15:22.326Z",
+  "changes": [
+    {
+      "service_id": "kyobo",
+      "signal": "i18n_ui",
+      "from": [
+        "en",
+        "ja",
+        "ko"
+      ],
+      "to": [
+        "en",
+        "ko"
+      ],
+      "changed_at": "2026-12-30T23:15:22.326Z",
+      "vantage_point": {
+        "country": "ca",
+        "region": "Quebec",
+        "ip_asn": "AS8075"
+      }
+    }
+  ]
+}

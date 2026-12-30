@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "us",
+            "country": "ca",
             "http_status": 200,
             "final_url": "https://www.yeogi.com/",
             "redirected": false,
-            "elapsed_ms": 2759,
-            "body_sha256": "2de2dac56d08e10e4b815fc37765eebbcf263606b9cb04861474e350a9ceb1a9",
+            "elapsed_ms": 2924,
+            "body_sha256": "561b403c8d029336ffe7994209fdea79932dbbd78e31b048b24358e7668ac761",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -91,6 +91,11 @@
             "value": "ok",
             "at": "2026-12-25T22:27:58.755Z",
             "note": null
+          },
+          "ca·Quebec": {
+            "value": "ok",
+            "at": "2026-12-30T23:15:22.326Z",
+            "note": null
           }
         }
       }
@@ -131,7 +136,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -164,7 +169,7 @@
         ],
         "three_ds": null
       },
-      "measured_at": "2026-12-29T23:03:33.201Z",
+      "measured_at": "2026-12-30T23:15:22.326Z",
       "first_seen_at": "2026-11-17T01:32:42.422Z",
       "last_changed_at": "2026-11-17T01:32:42.422Z",
       "method": "auto:payment_gate",
