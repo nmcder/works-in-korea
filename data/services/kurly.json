@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "ca",
+            "country": "us",
             "http_status": 200,
             "final_url": "https://www.kurly.com/main",
             "redirected": true,
-            "elapsed_ms": 4169,
-            "body_sha256": "2e117341509f299349557cb69e791ef4d44322fd3d77922aa3e88d49bb4c67ab",
+            "elapsed_ms": 2648,
+            "body_sha256": "a3b46bda8c89a6c7d39ac2aeb7db3103f3688d084f4a625195e30202596c6ede",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-25T22:27:58.755Z",
+            "at": "2026-12-31T23:08:48.092Z",
             "note": null
           },
           "ca·Quebec": {
@@ -136,7 +136,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -165,7 +165,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

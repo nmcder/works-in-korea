@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "ca",
+            "country": "us",
             "http_status": 200,
             "final_url": "https://www.kbanknow.com/web/web-home/home/main",
             "redirected": true,
-            "elapsed_ms": 5229,
-            "body_sha256": "2f7f7d6a469d65b4ca63e9a8b7e0b4f49fbd036d86967588f802e0f396192561",
+            "elapsed_ms": 3724,
+            "body_sha256": "076bafe2ecd0623e54dff539994fd4526ae0b1e8bb1e78d62fdbb3608d2648bd",
             "content_type": "text/html",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-25T22:27:58.755Z",
+            "at": "2026-12-31T23:08:48.092Z",
             "note": null
           },
           "ca·Quebec": {
@@ -105,7 +105,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -154,7 +154,7 @@
           }
         ],
         "hint": "가입 화면으로 직접 들어가는 주소를 hints.signup_url 에 넣으면 측정된다",
-        "last_attempt_at": "2026-12-30T23:15:22.326Z",
+        "last_attempt_at": "2026-12-31T23:08:48.092Z",
         "last_attempt_failed": "가입 절차가 아니라 로그인 화면으로 보임 — 가입 단계의 본인인증 여부는 판정하지 않음"
       }
     },
@@ -164,7 +164,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-16T18:23:49.790Z",
       "last_changed_at": "2026-08-16T18:23:49.790Z",
       "method": "auto:app_availability",
@@ -193,7 +193,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

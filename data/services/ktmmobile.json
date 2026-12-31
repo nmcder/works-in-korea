@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "ca",
+            "country": "us",
             "http_status": 200,
             "final_url": "http://www.ktmmobile.com/main.do",
             "redirected": true,
-            "elapsed_ms": 6858,
-            "body_sha256": "2f90ce67d9a8e7372f0d46edc820c03d8e771cf525ef8631cca8d7be390ceab5",
+            "elapsed_ms": 6407,
+            "body_sha256": "2969bcd03121c2a30555214eb1635f2f8ad661723e2680d2ffb54a4703f62b4c",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-25T22:27:58.755Z",
+            "at": "2026-12-31T23:08:48.092Z",
             "note": null
           },
           "ca·Quebec": {
@@ -118,7 +118,7 @@
     },
     "signup_phone_auth": {
       "value": "required",
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:signup_phone_auth",
@@ -165,7 +165,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -194,7 +194,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -260,7 +260,7 @@
           "reason": "명시적 문구 없음 — 휴리스틱만으로는 판정하지 않는다"
         },
         "reused": "고객지원 페이지 내용이 지난 측정과 동일해 재분류하지 않음 (LLM 호출 생략)",
-        "last_attempt_at": "2026-12-30T23:15:22.326Z",
+        "last_attempt_at": "2026-12-31T23:08:48.092Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },

@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:47:26.950Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "ca",
+            "country": "us",
             "http_status": 200,
             "final_url": "https://english.visitkorea.or.kr/svc/main/index.do",
             "redirected": true,
-            "elapsed_ms": 3964,
-            "body_sha256": "055fd43b33e08668a262acf68bcd71967cdb8b638c4327979dab3e510c3ec6ba",
+            "elapsed_ms": 3372,
+            "body_sha256": "f81887670362053b92fe031df0e57c36aaed7fa268ccf9ab0d7f6f905fd43f1c",
             "content_type": "text/html;charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-25T22:27:58.755Z",
+            "at": "2026-12-31T23:08:48.092Z",
             "note": null
           },
           "ca·Quebec": {
@@ -112,7 +112,7 @@
         "th",
         "zh"
       ],
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-16T11:45:03.019Z",
       "last_changed_at": "2026-08-16T11:45:03.019Z",
       "method": "auto:i18n_ui",
@@ -131,9 +131,9 @@
         ],
         "language_switcher_links": {
           "en": [
-            "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?menuSn=260&crsSn=620488",
-            "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?menuSn=260&crsSn=600845",
-            "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?menuSn=260&crsSn=379798",
+            "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?menuSn=260&crsSn=251",
+            "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?menuSn=260&crsSn=202214",
+            "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?menuSn=260&crsSn=610756",
             "https://english.visitkorea.or.kr/vkmap/gis_od.kto?mode=mapSearch&amp;lang=1",
             "https://english.visitkorea.or.kr/svc/main/index.do"
           ],
@@ -166,7 +166,7 @@
           }
         ],
         "accept_language_responsive": true,
-        "latin_char_ratio": 0.819,
+        "latin_char_ratio": 0.815,
         "hangul_char_ratio": 0.004,
         "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
       }
@@ -191,7 +191,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T18:24:37.122Z",
       "last_changed_at": "2026-08-15T18:24:37.122Z",
       "method": "auto:app_availability",
@@ -220,7 +220,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:47:26.950Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -281,7 +281,7 @@
           "reason": "명시적 문구 없음 — 휴리스틱만으로는 판정하지 않는다"
         },
         "reused": "고객지원 페이지 내용이 지난 측정과 동일해 재분류하지 않음 (LLM 호출 생략)",
-        "last_attempt_at": "2026-12-30T23:15:22.326Z",
+        "last_attempt_at": "2026-12-31T23:08:48.092Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },

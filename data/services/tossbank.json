@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "ca",
+            "country": "us",
             "http_status": 200,
             "final_url": "https://www.tossbank.com/",
             "redirected": false,
-            "elapsed_ms": 3889,
-            "body_sha256": "d67c232ff1bcd498b787dbd89a1a27724890d1c18d821e04f822490699112fe1",
+            "elapsed_ms": 3416,
+            "body_sha256": "45433ce318b51c483b1ac105ec77f2834419d9f9c9a01c66b7f8b433c3adf266",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-25T22:27:58.755Z",
+            "at": "2026-12-31T23:08:48.092Z",
             "note": null
           },
           "ca·Quebec": {
@@ -153,7 +153,7 @@
           }
         ],
         "hint": "data/seeds/services.seed.json 의 hints.signup_url 을 채우면 측정 가능해진다",
-        "last_attempt_at": "2026-12-30T23:15:22.326Z",
+        "last_attempt_at": "2026-12-31T23:08:48.092Z",
         "last_attempt_failed": "가입 페이지를 찾지 못함"
       }
     },
@@ -163,7 +163,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -192,7 +192,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

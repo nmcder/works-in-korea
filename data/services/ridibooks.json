@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -29,12 +29,12 @@
         "vantage_points": [
           {
             "id": "github-actions",
-            "country": "ca",
+            "country": "us",
             "http_status": 200,
             "final_url": "https://ridibooks.com/comics/ebook",
             "redirected": true,
-            "elapsed_ms": 3419,
-            "body_sha256": "872827b17763ab0fb4eeadba7c875a10f663a2e18243ffa8272e8a28d509c330",
+            "elapsed_ms": 3312,
+            "body_sha256": "55d4a1a93421bc4912d89fd766edcdab5cd95fc6d1809893bbdba119f1e7547d",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -89,7 +89,7 @@
           },
           "us·Oregon": {
             "value": "ok",
-            "at": "2026-12-25T22:27:58.755Z",
+            "at": "2026-12-31T23:08:48.092Z",
             "note": null
           },
           "ca·Quebec": {
@@ -105,7 +105,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-12-14T07:22:10.316Z",
       "last_changed_at": "2026-12-14T07:22:10.316Z",
       "method": "auto:i18n_ui",
@@ -132,8 +132,8 @@
           }
         ],
         "accept_language_responsive": true,
-        "latin_char_ratio": 0.294,
-        "hangul_char_ratio": 0.388,
+        "latin_char_ratio": 0.265,
+        "hangul_char_ratio": 0.387,
         "note": "ko는 한국 서비스 기준선으로 항상 포함된다. ko 외 언어는 선언(hreflang/lang)·전환 링크·전용 경로 중 하나 이상에서 탐지된 것이며, 번역 품질이나 커버리지는 측정하지 않는다."
       }
     },
@@ -157,7 +157,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -186,7 +186,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-30T23:15:22.326Z",
+      "measured_at": "2026-12-31T23:08:48.092Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -251,7 +251,7 @@
           "latin_ratio": 0.169,
           "reason": "명시적 문구 없음 — 휴리스틱만으로는 판정하지 않는다"
         },
-        "last_attempt_at": "2026-12-30T23:15:22.326Z",
+        "last_attempt_at": "2026-12-31T23:08:48.092Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },
