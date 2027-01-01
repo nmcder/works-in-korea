@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-12-25T22:27:58.755Z",
       "last_changed_at": "2026-12-25T22:27:58.755Z",
       "method": "auto:overseas_access",
@@ -33,8 +33,8 @@
             "http_status": 200,
             "final_url": "https://www.hanatour.com/v2/home",
             "redirected": true,
-            "elapsed_ms": 3800,
-            "body_sha256": "fe78d04aa13f69bf42bc409e711b6e2cfa465b046d364249a3c54e24b68b1611",
+            "elapsed_ms": 6487,
+            "body_sha256": "c5709ac7cb367e3bf35e0e7c00031f069a4dd6d93b0ef23ffb1a93a6ead69977",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
             "ambiguous_deny_markers": []
@@ -64,7 +64,7 @@
           },
           "us·Washington": {
             "value": "ok",
-            "at": "2026-12-15T13:41:31.754Z",
+            "at": "2027-01-01T23:14:58.896Z",
             "note": null
           },
           "us·Illinois": {
@@ -136,7 +136,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-08-16T18:23:49.790Z",
       "last_changed_at": "2026-08-16T18:23:49.790Z",
       "method": "auto:app_availability",
@@ -165,7 +165,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-10-29T22:25:03.848Z",
       "last_changed_at": "2026-10-29T22:25:03.848Z",
       "method": "auto:payment_gate",

@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "ok",
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-08-15T02:48:11.388Z",
       "last_changed_at": null,
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://www.tossbank.com/",
             "redirected": false,
-            "elapsed_ms": 3416,
+            "elapsed_ms": 3273,
             "body_sha256": "45433ce318b51c483b1ac105ec77f2834419d9f9c9a01c66b7f8b433c3adf266",
             "content_type": "text/html; charset=utf-8",
             "geo_block_markers": [],
@@ -64,7 +64,7 @@
           },
           "us·Washington": {
             "value": "ok",
-            "at": "2026-12-15T13:41:31.754Z",
+            "at": "2027-01-01T23:14:58.896Z",
             "note": null
           },
           "us·Illinois": {
@@ -153,7 +153,7 @@
           }
         ],
         "hint": "data/seeds/services.seed.json 의 hints.signup_url 을 채우면 측정 가능해진다",
-        "last_attempt_at": "2026-12-31T23:08:48.092Z",
+        "last_attempt_at": "2027-01-01T23:14:58.896Z",
         "last_attempt_failed": "가입 페이지를 찾지 못함"
       }
     },
@@ -163,7 +163,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -192,7 +192,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",

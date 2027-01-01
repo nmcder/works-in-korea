@@ -20,7 +20,7 @@
   "signals": {
     "overseas_access": {
       "value": "blocked",
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-12-22T00:02:02.964Z",
       "last_changed_at": "2026-12-22T00:02:02.964Z",
       "method": "auto:overseas_access",
@@ -33,7 +33,7 @@
             "http_status": 200,
             "final_url": "https://mfront.homeplus.co.kr/",
             "redirected": true,
-            "elapsed_ms": 4005,
+            "elapsed_ms": 4174,
             "body_sha256": "73e29901ba378aead52cdbfdcdcce1c715a879b434d5d86da5bfd613ebcf7fbc",
             "content_type": "text/html;charset=UTF-8",
             "geo_block_markers": [
@@ -65,9 +65,9 @@
             "note": null
           },
           "us·Washington": {
-            "value": "ok",
-            "at": "2026-12-15T13:41:31.754Z",
-            "note": null
+            "value": "blocked",
+            "at": "2027-01-01T23:14:58.896Z",
+            "note": "본문이 지역(국가) 제한을 명시함"
           },
           "us·Illinois": {
             "value": "blocked",
@@ -102,7 +102,7 @@
         "en",
         "ko"
       ],
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:i18n_ui",
@@ -144,7 +144,7 @@
         "android_listed": true,
         "countries": null
       },
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-08-15T08:07:45.107Z",
       "last_changed_at": "2026-08-15T08:07:45.107Z",
       "method": "auto:app_availability",
@@ -173,7 +173,7 @@
         "gateways": [],
         "three_ds": null
       },
-      "measured_at": "2026-12-31T23:08:48.092Z",
+      "measured_at": "2027-01-01T23:14:58.896Z",
       "first_seen_at": "2026-08-15T02:51:04.464Z",
       "last_changed_at": null,
       "method": "auto:payment_gate",
@@ -229,7 +229,7 @@
           "reason": "명시적 문구 없음 — 휴리스틱만으로는 판정하지 않는다"
         },
         "reused": "고객지원 페이지 내용이 지난 측정과 동일해 재분류하지 않음 (LLM 호출 생략)",
-        "last_attempt_at": "2026-12-31T23:08:48.092Z",
+        "last_attempt_at": "2027-01-01T23:14:58.896Z",
         "last_attempt_failed": "unknown 으로 돌아옴"
       }
     },
